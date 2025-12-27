@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>beef weight calculator</title>
+    <style>
+        #container {
+            padding: 2rem;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h1 {
+            margin: 1rem 0;
+        }
+
+        #inputDiv {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        #inputDiv>input {
+            padding: 0.6rem 0.3rem;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <h1>Input Section</h1>
+        <div id="inputDiv">
+            <input type="number" id="inpWeight" placeholder="Input Weight" oninput="calc()">
+            <input type="number" id="inpTax" placeholder="Input Tax" oninput="calc()">
+            <input type="number" id="inpTransport" placeholder="Input Transport Fee" oninput="calc()">
+            <input type="number" id="inpMaking" placeholder="Input Making Fee" oninput="calc()">
+            <input type="number" id="inpExtra" placeholder="Input Extra Fee" oninput="calc()">
+        </div>
+        <h1>Income Section</h1>
+        <div id="Income Section">
+            <p id="ip1">beef : 00 tk</p>
+            <p id="ip2">Paya : 00 tk</p>
+            <p id="ip3">Camra : 00 tk</p>
+            <p id="ip4">Head : 00 tk</p>
+            <p id="ip5">Bot : 00 tk</p>
+            <h3 id="ip6">Total : 00</h3>
+        </div>
+        <h1>Expense Section</h1>
+        <div id="Income Section">
+            <p id="ep1">beef : 00 tk</p>
+            <p id="ep2">Tax : 00 tk</p>
+            <p id="ep8">Total price with Tax : 00 tk</p>
+            <p id="ep3">Transport : 00 tk</p>
+            <p id="ep4">making : 00 tk</p>
+            <p id="ep5">Extra : 00 tk</p>
+            <p id="ep7">Total : 00 tk</p>
+            <h3 id="ep6">Profit : 00</h3>
+        </div>
+    </div>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
